@@ -8,7 +8,7 @@ hl.layer_rule({
   blur = true,
 })
 hl.layer_rule({
-  match = { namespace = "^(quickshell:notifications:overlay|quickshell:osd)$" },
+  match = { namespace = "^(quickshell:osd)$" },
   ignore_alpha = 0.2,
 })
 hl.layer_rule({
@@ -16,7 +16,7 @@ hl.layer_rule({
   ignore_alpha = 0.5,
 })
 hl.layer_rule({
-  match = { namespace = "^(quickshell:sidebar)$" },
+  match = { namespace = "^(quickshell:sidebar|quickshell:notifications:overlay)$" },
   ignore_alpha = 0.4,
 })
 hl.layer_rule({
