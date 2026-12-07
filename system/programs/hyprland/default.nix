@@ -9,13 +9,11 @@ let
 in
 {
   imports = [
-    inputs.hyprland.nixosModules.default
-
     ./variables.nix
   ];
 
   environment.systemPackages = [
-    inputs.hyprland-contrib.packages.${system}.grimblast
+    inputs.hyprscreenshot.packages.${system}.hyprscreenshot
     inputs.self.packages.${system}.bibata-hyprcursor
   ];
 
@@ -25,11 +23,6 @@ in
   programs.hyprland = {
     enable = true;
     withUWSM = true;
-
-    plugins = with inputs.hyprland-plugins.packages.${system}; [
-      # hyprbars
-      # hyprexpo
-    ];
   };
 
   # tell Electron/Chromium to run on Wayland

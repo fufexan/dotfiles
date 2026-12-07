@@ -85,11 +85,6 @@ url = "hypr:hypridle"
 group = "hypr"
 follows = { nixpkgs = "nixpkgs", systems = "systems", hyprlang = "hyprland/hyprlang", hyprutils = "hyprland/hyprutils" }
 
-[inputs.hyprland-contrib]
-url = "hypr:contrib"
-group = "hypr"
-follows = { nixpkgs = "nixpkgs" }
-
 [inputs.hyprland-plugins]
 url = "hypr:hyprland-plugins"
 group = "hypr"
@@ -98,12 +93,16 @@ follows = { hyprland = "hyprland" }
 [inputs.hyprlock]
 url = "hypr:hyprlock"
 group = "hypr"
-follows = { nixpkgs = "nixpkgs", systems = "systems", hyprlang = "hyprland/hyprlang", hyprutils = "hyprland/hyprutils", hyprgraphics = "hyprland/hyprgraphics" }
+# follows = { nixpkgs = "nixpkgs", systems = "systems", hyprlang = "hyprland/hyprlang", hyprutils = "hyprland/hyprutils", hyprgraphics = "hyprland/hyprgraphics" }
 
 [inputs.hyprpaper]
 url = "hypr:hyprpaper"
 group = "hypr"
 follows = { nixpkgs = "nixpkgs", systems = "systems", aquamarine = "hyprland/aquamarine", hyprlang = "hyprland/hyprlang", hyprutils = "hyprland/hyprutils", hyprgraphics = "hyprland/hyprgraphics", hyprwire = "hyprland/hyprwire" }
+
+[inputs.hyprscreenshot]
+url = "hypr:hyprscreenshot"
+follows = { nixpkgs = "nixpkgs", systems = "systems", aquamarine = "hyprland/aquamarine", hyprutils = "hyprland/hyprutils", hyprgraphics = "hyprland/hyprgraphics", hyprtoolkit = "hyprland/hyprtoolkit" }
 
 [inputs.quickshell]
 url = "git+https://git.outfoxxed.me/outfoxxed/quickshell"
