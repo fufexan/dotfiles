@@ -13,6 +13,7 @@
     "hyprpaper": "github:hyprwm/hyprpaper",
     "hyprqt6engine": "github:hyprwm/hyprqt6engine",
     "hyprscreenshot": "github:hyprwm/hyprscreenshot",
+    "kopuz": "github:Kopuz-org/kopuz",
     "lanzaboote": "github:nix-community/lanzaboote",
     "nix-gaming": "github:fufexan/nix-gaming",
     "nix-index-db": "github:nix-community/nix-index-database",
@@ -144,6 +145,14 @@
     "rev": "2f5fc54f55f38ea499747bd0bc517ec170b06bb5",
     "narHash": "sha256-jpwXaZe/fNfDT3eVP19INAA0F+g1JSuUjszceK9hli4=",
     "lastModified": 1796156693
+  },
+  "kopuz": {
+    "type": "github",
+    "owner": "Kopuz-org",
+    "repo": "kopuz",
+    "rev": "43a4a5863cf2017d2fd11274dd99db3029452bf2",
+    "narHash": "sha256-J+7U42Re9NBdb0hzpfVSRPhwMzUuDLjLL8djavDUtTQ=",
+    "lastModified": 1796644734
   },
   "lanzaboote": {
     "type": "github",

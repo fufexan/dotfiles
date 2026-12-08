@@ -151,3 +151,7 @@ hyprutils = "hyprland/hyprutils"
 
 [inputs.helix]
 url = "github:helix-editor/helix"
+
+[inputs.kopuz]
+url = "github:Kopuz-org/kopuz"
+follows = { nixpkgs = "nixpkgs" }

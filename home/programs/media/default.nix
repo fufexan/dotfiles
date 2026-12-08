@@ -1,4 +1,9 @@
-{ pkgs, self, ... }:
+{
+  pkgs,
+  self,
+  inputs,
+  ...
+}:
 # media - control and enjoy audio/video
 {
   imports = [
@@ -13,6 +18,7 @@
 
     # audio
     amberol
+    inputs.kopuz.packages.${pkgs.stdenv.hostPlatform.system}.kopuz
 
     # images
     loupe
